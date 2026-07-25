@@ -1,2 +1,2 @@
-# -konomische_Kausalsten_von_ChatGPT
+# Ökonomische_Kausalsten_von_ChatGPT
 -
