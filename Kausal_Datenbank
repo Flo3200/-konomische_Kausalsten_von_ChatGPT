@@ -1,7 +1,3 @@
-# -konomische_Kausalsten_von_ChatGPT
-# Eine Liste von Dictionaries - der Standard-Weg in Python, um mehrere
-# "Datensaetze" mit denselben Feldern zu speichern (aehnlich einer Tabelle).
-
 kausaldaten = [
   {
     "ursache": "Unternehmensteuersenkung",
